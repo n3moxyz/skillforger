@@ -121,3 +121,7 @@ Skillforger is opinionated but adaptable:
 - **Scoring scale**: Default is 0-10 with 7.0 pass bar. Adjust in the rubric template if needed
 - **Focus criteria rules**: Change the max active count (default 2) or rotation threshold (default 3 consecutive runs at 8+)
 - **Notification**: Add a notification step to the judge if you want scoring alerts
+
+## License
+
+[MIT](LICENSE)
